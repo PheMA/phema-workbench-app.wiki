@@ -2,4 +2,4 @@ Welcome to the PhEMA Workbench documentation. See the available pages in the men
 
 ## Overview
 
-The goal of the PhEMA workbench is to be a single application that can be used for FHIR-native and cross-platform (via [cql-on-omop](https://github.com/PhEMA/cql-on-omop) EHR-driven phenotyping. That is, constructing cohorts of patients matching specific inclusion and exclusion criteria. See the [PhEMA homepage](https://projectphema.org) for more information and related publications.
+The goal of the PhEMA workbench is to be a single application that can be used for FHIR-native and cross-platform (via [cql-on-omop](https://github.com/PhEMA/cql-on-omop)) EHR-driven phenotyping. That is, constructing cohorts of patients matching specific inclusion and exclusion criteria. See the [PhEMA homepage](https://projectphema.org) for more information and related publications.
