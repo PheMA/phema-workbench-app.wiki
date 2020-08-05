@@ -82,4 +82,4 @@ fetch('https://cors.phema.science:4321/http://cts.nlm.nih.gov/fhir')
 
 ## Workbench Ingress
 
-
+The ingress is a simple Nginx reverse proxy that forwards requests to the appropriate service depending on the URL.
