@@ -17,12 +17,12 @@ You will also need to configure Basic Auth using your UMLS username and password
 
 ## Uploading
 
-It is also possible upload files to be added to the `Bundle`. Supported files are:
+It is also possible to upload files to be added to the `Bundle`. Supported files are:
 
   * FHIR `Bundles` that contain `ValueSet` and `CodeSystem` resources
   * Individual `ValueSet` and `CodeSystem` resources
-  * `exportedConceptSets.zip` files exported from the OHDSI Atlas applications
-  * Individual CSV files contained the Atlas ZIP file 
+  * `exportedConceptSets.zip` files exported from the OHDSI Atlas application
+  * Individual CSV files contained in the Atlas ZIP file 
 
 ## Saving
 
