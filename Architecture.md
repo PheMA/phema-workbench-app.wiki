@@ -30,7 +30,7 @@ The Workbench App (code in this repository) is the part of the PhEMA Workbench t
 
 #### Connection Manager
 
-The [`connection-manager`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/connection-manager) package contains the code responsible for adding and viewing server connection (editing and deleting are still TODO). The interface for the `ConnectionManager` React component is:
+The [`connection-manager`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/connection-manager) package contains the code responsible for adding and viewing server connections (editing and deleting are still TODO). The interface for the `ConnectionManager` React component is:
 
 ```ts
 interface ConnectionManagerProps {
@@ -59,7 +59,7 @@ See dedicated wiki page.
 
 #### Terminology Utils
 
-The [`terminology-utils`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/terminology-utils) package contains utility functions for working with FHIR termonologies and OMOP concept sets.
+The [`terminology-utils`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/terminology-utils) package contains utility functions for working with FHIR terminologies and OMOP concept sets.
 
 #### Workbench App
 
