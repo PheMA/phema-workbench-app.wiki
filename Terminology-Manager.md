@@ -1,5 +1,3 @@
-# Terminology Manager
-
 The Terminology Manager is a small application exposed as a React component that provides some functionality to prepare value sets for FHIR-native phenotyping. The main idea is to build a FHIR [`Bundle`](https://www.hl7.org/fhir/bundle.html) in the browser that contains [`CodeSystem`](https://www.hl7.org/fhir/codesystem.html) and [`ValueSet`](https://www.hl7.org/fhir/valueset.html) resources. This `Bundle` can then be downloaded or submitted directly to a FHIR server to prepare the server for phenotyping. There are two ways to add to the `Bundle`, which are described below.
 
 Note that in both cases the Terminology Manager will attempt to search for and add dependent value sets and code systems to the `Bundle` if a source server is selected.
