@@ -24,5 +24,62 @@ The [Workbench API](https://github.com/PheMA/phema-workbench-api) is the API bac
 
 Currently, there are endpoints for running `cql-on-omop`, translating CQL to ELM, and generating a Graphviz DOT representation of a CQL library. The Workbench API is still in the early phases of development. More documentation to follow.
 
+## Workbench App
+
+The Workbench App (code in this repository) is the part of the PhEMA Workbench that runs in the browser. It is primarily written in TypeScript and React, and the code is arranged in a monorepo using a Yarn workspace. See [the main readme](https://github.com/PheMA/phema-workbench-app/blob/master/readme.md) for more information. All packages are contained in the [`/packages`](https://github.com/PheMA/phema-workbench-app/tree/master/packages) directory. The packages are briefly described below.
+
+#### Connection Manager
+
+The [`connection-manager`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/connection-manager) package contains the code responsible for adding and viewing server connection (editing and deleting are still TODO). The interface for the `ConnectionManager` React component is:
+
+```ts
+interface ConnectionManagerProps {
+  connections: Connections;
+  setConnections: (connections: Connections) => void;
+}
+```
+
+See all package type definitions [here](https://github.com/PheMA/phema-workbench-app/blob/5b366327bbaad6ca51e7f6dfc775b0262b3ff068/packages/connection-manager/src/module.d.ts).
+
+#### CQL Editor
+
+The [`cql-editor`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/cql-editor) package exports the CQL code editor component, which uses [Monaco](https://microsoft.github.io/monaco-editor/).
+
+#### FHIR Utils
+
+The [`fhir-utils`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/fhir-utils) package contains utilities for working with FHIR servers and data.
+
+#### Phenotype Visualizer
+
+The [`phenotype-visualizer`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/phenotype-visualizer) package contains the very early stages of the browser part of the phenotype visualization code.
+
+#### Terminology Manager
+
+See dedicated wiki page.
+
+#### Terminology Utils
+
+The [`terminology-utils`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/terminology-utils) package contains utility functions for working with FHIR termonologies and OMOP concept sets.
+
+#### Workbench App
+
+The [`workbench-app`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/workbench-app) is the main entry point. It contains the main outer component mounted into the DOM.
+
+#### Workbench Common
+
+The [`workbench-common`](https://github.com/PheMA/phema-workbench-app/tree/master/packages/workbench-common) package contains components that are shared between multiple other packages.
+
+## CORS Proxy
+
+The CORS proxy is an instance of [`cors-anywhere`](https://github.com/Rob--W/cors-anywhere) and is mainly to support querying the VSAC FHIR server, which unfortunately is not correctly configured to handle cross-origin requests.
+
+To use the CORS proxy, just add the desired URL as a suffix in the request:
+
+```js
+fetch('https://cors.phema.science:4321/http://cts.nlm.nih.gov/fhir')
+  .then(response => console.log(response))
+```
+
+## Workbench Ingress
 
 
